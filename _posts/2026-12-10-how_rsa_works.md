@@ -16,7 +16,7 @@ RSA-2048 was initially a commonly used system consisting of N being 2048 bits lo
 
 ### Math Ideas behind RSA
 
-- The totient function (\phi(n))
+- The totient function ($\phi(n)$)
 
    - A number has prime factors. E.g. 30 = 2 x 3 x 5. We aim to count all the numbers below n which are coprime to n i.e. gcd(a,n) = 1, where a is the number. However, the proof will not be demonstrated here.
    - In sage, one can do totient(n).
@@ -28,23 +28,22 @@ Before getting into RSA, I would like to clarify some doubts that some beginners
 The key idea of RSA involves Euler's theorem.
 
 Eulers theorem states that:
-$$
-a^{\varphi(n)} \equiv 1 \pmod{n}
-$$
+
+$$a^{\varphi(n)} \equiv 1 \pmod{n}$$
+
 where $$\gcd(a,n) = 1$$.
 
-If we have numbers e, a^e, and we can find a number d such that $$ed \equiv 1 \pmod{n}$$, then we could do the below operation for a huge range of a:
-$$
-a^{ed} \equiv a^{k\varphi(n)+1}
-$$
+If we have numbers e, $$a^{e}$$ , and we can find a number d such that $$ed \equiv 1 \pmod{n}$$, then we could do the below operation for a huge range of a:
+
+$$a^{ed} \equiv a^{k\varphi(n)+1}$$
+
 since $$ed \equiv 1 \pmod{n}$$.
 
-> Note that d is the inverse of e mod n. That way, we could define some d = e^-1 (mod n). This can be done in python using d = pow(e,-1,n). This also means that **an inverse of e must exist in order to decrypt the ciphertext**.
+> Note that d is the inverse of e mod n. That way, we could define some $$d = e^{-1} \pmod{n}$$. This can be done in python using d = pow(e,-1,n). This also means that **an inverse of e must exist in order to decrypt the ciphertext**.
 
 By Euler's theorem,
-$$
-a^{k\varphi(n)+1} \equiv a^{k\varphi(n)+1} \equiv a^{\varphi(n)}^{k} * N \pmod(N) = a (mod n).
-$$
+
+$$a^{k\varphi(n)+1} \equiv a^{k\varphi(n)+1} \equiv a^{\varphi(n)}^{k} * N \pmod(N) = a \pmod{n}.$$
 
 That way, by finding out d, we would be able to effectively recover a.
 
