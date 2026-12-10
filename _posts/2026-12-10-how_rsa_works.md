@@ -16,7 +16,7 @@ RSA-2048 was initially a commonly used system consisting of N being 2048 bits lo
 
 ### Math Ideas behind RSA
 
-- The totient function ($\phi(n)$)
+- The totient function ($$\phi(n)$$)
 
    - A number has prime factors. E.g. 30 = 2 x 3 x 5. We aim to count all the numbers below n which are coprime to n i.e. gcd(a,n) = 1, where a is the number. However, the proof will not be demonstrated here.
    - In sage, one can do totient(n).
@@ -56,15 +56,15 @@ Notice that while doing RSA, it is essential for $$\varphi(n)$$ to be found in o
 Let p,q be two prime numbers which are 1024 bits long i.e.
 
 $$ 
-2^1024 <= p,q <= 2^1025
+2^{1024} <= p,q <= 2^{1025}
 $$
 
 Set an exponent, e, for our RSA. Let N = p * q. (N,e) is our **public key**. Let's say we want to decrypt $$c = N^{e}$$ (the ciphertext). c has been converted into a number by some algorithm.
 
 We would do these operations:
 1. Since we know p,q, we find $$\varphi(n)$$ via doing $$\varphi(n) = (p-1) * (q-1)$$.
-2. Find the inverse of e, d, such that $$ed = 1 (\pmod{n})$$. (N,d) would be our **private key**.
-3. Find the original message, $$m = c^{d} (\pmod{n}) $$.
+2. Find the inverse of e, d, such that $$ed = 1 \pmod{n}$$. (N,d) would be our **private key**.
+3. Find the original message, $$m = c^{d} \pmod{n}$$.
 4. Convert it back to the original text.
 
 On the other hand, encryption works via $$c = m^{e}$$. This would also require us to turn m into a number before encrypting the message.
