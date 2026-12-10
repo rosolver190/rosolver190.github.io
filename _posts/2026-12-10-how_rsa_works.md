@@ -56,7 +56,7 @@ Notice that while doing RSA, it is essential for $$\varphi(n)$$ to be found in o
 Let p,q be two prime numbers which are 1024 bits long i.e.
 
 $$ 
-2^{1024} <= p,q <= 2^{1025}
+2^{1024} \leq p,q \leq 2^{1025}
 $$
 
 Set an exponent, e, for our RSA. Let N = p * q. $$(N,e)$$ is our **public key**. Let's say we want to decrypt $$c = N^{e}$$ (the ciphertext). c has been converted into a number by some algorithm.
