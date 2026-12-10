@@ -1,7 +1,7 @@
 ---
 title: How RSA works
 author: rosolver190
-date: 2026-12-10 (approximately 15:00)
+date: 2026-12-10 15:00:00 +08:00
 categories: [Cybersecurity, Crypto, RSA]
 tags: [rsa]
 render_with_liquid: false
