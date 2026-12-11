@@ -34,13 +34,13 @@ $$a^{\varphi(n)} \equiv 1 \pmod{n}$$
 
 where $$\gcd(a,n) = 1$$.
 
-If we have numbers e, $$a^{e}$$ , and we can find a number d such that $$ed \equiv 1 \pmod{n}$$, then we could do the below operation for a huge range of a:
+If we have numbers e, $$a^{e}$$ , and we can find a number d such that $$ed \equiv 1 \pmod{\varphi(n)}$$, then we could do the below operation for a huge range of a:
 
 $$a^{ed} \equiv a^{k\varphi(n)+1}$$
 
-since $$ed \equiv 1 \pmod{n}$$.
+since $$ed \equiv 1 \pmod{\varphi(n)}$$.
 
-> Note that d is the inverse of e mod n. That way, we could define some $$d = e^{-1} \pmod{n}$$. This can be done in python using d = pow(e,-1,n). This also means that **an inverse of e must exist in order to decrypt the ciphertext**.
+> Note that d is the inverse of e mod n. That way, we could define some $$d = e^{-1} \pmod{\varphi(n)}$$. This can be done in python using d = pow(e,-1,n). This also means that **an inverse of e must exist in order to decrypt the ciphertext**.
 
 By Euler's theorem,
 
