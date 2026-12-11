@@ -9,7 +9,7 @@ math: true
 ---
 This post aims to introduce RSA as a way to kickstart this blogspot website.
 
-RSA (Rivest–Shamir–Adleman) is a fundamental encryption algorithm commonly used by many secure systems. The security of RSA lies on how hard it is to factorize two very, very large primes. In this article, I aim to introduce this algorithm and some weaknesses associated with RSA.
+RSA (Rivest–Shamir–Adleman) is a fundamental encryption algorithm commonly used by many secure systems. The security of RSA lies on how hard it is to factorize two very, very large primes. In this article, I aim to introduce this algorithm and the mathematical ideas behind RSA.
 
 ### Security of RSA
 
