@@ -9,4 +9,4 @@ order: 4
 
 ### About Me
 
-Hi! I am a beginner CTF player who is also interested in mathematics. 
+Hi! I am a beginner CTF player who is interested in mathematics. 
