@@ -44,7 +44,7 @@ since $$ed \equiv 1 \pmod{n}$$.
 
 By Euler's theorem,
 
-$$a^{k\varphi(n)+1} \equiv a^{k\varphi(n)+1} \equiv \left(a^{\varphi(n)}\right)^k * N \pmod{n} = a \pmod{n}.$$
+$$a^{k\varphi(n)+1} \equiv a^{k\varphi(n)+1} \equiv \left(a^{\varphi(n)}\right)^k * a \pmod{n} = a \pmod{n}.$$
 
 That way, by finding out d, we would be able to effectively recover a.
 
