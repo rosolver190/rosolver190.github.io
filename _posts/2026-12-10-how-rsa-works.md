@@ -64,7 +64,7 @@ Set an exponent, e, for our RSA. Let N = p * q. $$(N,e)$$ is our **public key**.
 
 We would do these operations:
 1. Since we know p,q, we find $$\varphi(n)$$ via doing $$\varphi(n) = (p-1) * (q-1)$$.
-2. Find the inverse of e, d, such that $$ed = 1 \pmod{n}$$. $$(N,d)$$ would be our **private key**.
+2. Find the inverse of e, d, such that $$ed = 1 \pmod{\varphi(n)}$$. $$(N,d)$$ would be our **private key**.
 3. Find the original message, $$m = c^{d} \pmod{n}$$.
 4. Convert it back to the original text.
 
