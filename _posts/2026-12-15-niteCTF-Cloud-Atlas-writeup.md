@@ -17,7 +17,7 @@ Putting the picture in google lens gives us some results. There is one result th
 
 ![Description](../assets/img/cloud1.png)
 
-By going to the Instagram user and searching around the instagram user's instagram posts, we notice that this particular post contains the picture that we were looking to find the location for:
+By viewing the Instagram user's profile and searching around her Instagram posts, we notice that this particular post contains the picture that we were looking to find the location for:
 
 ![Description](../assets/img/cloud2.png)
 
