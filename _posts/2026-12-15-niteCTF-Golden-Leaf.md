@@ -17,8 +17,12 @@ By searching up this hotel in Baidu, we get:
 
 Notice that there is an interesting result:
 
+![Description](../assets/img/golden2.png)
 
+As I know a little bit of Chinese, I realised that it most likely referred to the location of the picture. Searching up this location on Baidu maps would give us the location of the photo as:
 
-As I know a little bit of Chinese, I realised that it most likely referred to the location of the picture. Searching up this location on Baidu maps would give us the location of the photo, hence solving the challenge.
+![Description](../assets/img/golden3.png)
+
+Hence solving this challenge.
 
 Flag: nite{l3ts_put_1t_t1p2t1p_¬‿¬}
