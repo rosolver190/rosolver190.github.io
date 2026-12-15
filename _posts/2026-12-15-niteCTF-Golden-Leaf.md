@@ -2,7 +2,7 @@
 title: niteCTF2026 - Golden Leaf Writeup
 author: rosolver190
 date: 2026-12-15 12:30:00 +08:00
-categories: [Writeup, niteCTF]
+categories: [Writeup, niteCTF2026]
 tags: [osint]
 render_with_liquid: false
 ---
