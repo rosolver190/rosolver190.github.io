@@ -13,7 +13,7 @@ Looking around the street view, we notice that there is a shop called "上品二
 
 By searching up this hotel in Baidu, we get:
 
-![Description](files/image.png)
+![Description](../assets/img/golden1.png)
 
 Notice that there is an interesting result:
 
