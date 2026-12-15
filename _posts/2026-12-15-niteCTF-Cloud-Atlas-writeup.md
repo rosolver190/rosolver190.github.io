@@ -10,7 +10,7 @@ math: true
 
 We are given a street view of somewhere in the world and our task is to find the location of the street view.
 
-Firstly, I noticed this:
+Firstly, I noticed this from the street view:
 
 
 Putting the picture in google lens gives us some results. There is one result that shines due to its high resemblance to the original picture:
