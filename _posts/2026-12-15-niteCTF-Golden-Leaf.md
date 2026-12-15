@@ -25,7 +25,7 @@ As I know a little bit of Chinese, I realised that the title of the result most 
 
 ![Description](../assets/img/golden3.png)
 
-Hence solving this challenge. (Link: https://j.map.baidu.com/a7/Mt2M)
+Hence solving this challenge. (Link: https://j.map.baidu.com/53/lHZM)
 
 Flag: nite{l3ts_put_1t_t1p2t1p_¬‿¬}
 
