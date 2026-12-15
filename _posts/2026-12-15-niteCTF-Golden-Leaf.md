@@ -19,10 +19,12 @@ Notice that there is an interesting result:
 
 ![Description](../assets/img/golden2.png)
 
-As I know a little bit of Chinese, I realised that it most likely referred to the location of the picture. Searching up this location on Baidu maps would give us the location of the photo as:
+As I know a little bit of Chinese, I realised that the title of the result most likely referred to the location of the picture. Turns out, searching up the location of the title on Baidu maps indeed gives us the location:
 
 ![Description](../assets/img/golden3.png)
 
 Hence solving this challenge.
 
 Flag: nite{l3ts_put_1t_t1p2t1p_¬‿¬}
+
+
