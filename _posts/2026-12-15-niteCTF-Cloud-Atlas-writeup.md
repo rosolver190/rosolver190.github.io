@@ -12,16 +12,17 @@ We are given a street view of somewhere in the world and our task is to find the
 
 Firstly, I noticed this from the street view:
 
+![Description](../assets/img/cloud0.png)
 
-Putting the picture in google lens gives us some results. There is one result that shines due to its high resemblance to the original picture:
+Putting the picture in google lens gives us some results. There is one Instagram link result that shines due to its high resemblance to the original picture, posted by an Instagram account:
 
 ![Description](../assets/img/cloud1.png)
 
-By viewing the Instagram user's profile and searching around her Instagram posts, we notice that this particular post contains the picture that we were looking to find the location for:
+By viewing the Instagram account user's profile and searching around her Instagram posts, I noticed that this particular post contains the picture that we were looking to find the location for:
 
 ![Description](../assets/img/cloud2.png)
 
-I figured out that the other pictures in the post most likely referred to somewhere nearby this location. So, I decided to Google lens this image, which is another image inside the post:
+I figured out that the other pictures in the post most likely also referred to somewhere nearby this location. So, I decided to Google lens this image, which is another image inside the post:
 
 ![Description](../assets/img/cloud3.png)
 
@@ -29,11 +30,11 @@ Google Lens results suggest that this is a place located in Mechuka Valley, Arun
 
 ![Description](../assets/img/cloud4.png)
 
-Since this is a Google Street View, our search space would not be much. So, I decided to search from a place called "Camp D-Zang", by following the Google Street Path.
+I tried to search around Mechuka Valley in Google Maps. In particular, I decided to search from a place called "Camp D-Zang", by following the Google Street View coverage. The reason for picking this place is because it is located near the hills/mountains and it only contains a singular path.
 
 ![Description](../assets/img/cloud5.png)
 
-After following for some time, I reached the exact location in the challenge: https://maps.app.goo.gl/GyqpQUQfghU48dQc7
+After following the street view coverage for some time, I reached the exact location as shown in the challenge: https://maps.app.goo.gl/GyqpQUQfghU48dQc7
 
 Hence solving this challenge.
 
