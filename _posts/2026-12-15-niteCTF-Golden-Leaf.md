@@ -7,7 +7,9 @@ tags: [osint]
 render_with_liquid: false
 ---
 
-We are given a Baidu map Street View of what appears to be in China. (As seen from clues of Simplified Chinese text in the Street View)
+We are given a Street View of a location and we are tasked to find where it is.
+
+Firstly, notice that in the picture, there are clues of Simplified Chinese text being used. Hence, I narrowed this location down to China.
 
 Looking around the street view, we notice that there is a shop called "上品二部 鑫澤宾馆 商务...". The word "宾馆" likely indicated that it is a location, as "宾馆" translated to english is "hotel".
 
