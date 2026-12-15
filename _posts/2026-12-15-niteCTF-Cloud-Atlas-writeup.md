@@ -25,7 +25,7 @@ I figured out that the other pictures in the post most likely referred to somewh
 
 ![Description](../assets/img/cloud3.png)
 
-Turns out, this is a place located in Mechuka Valley, Arunachal Pradesh, India.
+Google Lens results suggest that this is a place located in Mechuka Valley, Arunachal Pradesh, India, as shown in the image below:
 
 ![Description](../assets/img/cloud4.png)
 
