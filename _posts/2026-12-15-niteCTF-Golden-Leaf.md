@@ -1,1 +1,26 @@
+---
+title: How RSA works
+author: rosolver190
+date: 2026-12-15 12:30:00 +08:00
+categories: [Writeup, niteCTF]
+tags: [osint]
+render_with_liquid: false
+---
 
+### niteCTF2026 - Golden Leaf Writeup
+
+We are given a Baidu map Street View of what appears to be in China. (As seen from clues of Simplified Chinese text in the Street View)
+
+Looking around the street view, we notice that there is a shop called "上品二部 鑫澤宾馆 商务...". The word "宾馆" likely indicated that it is a location, as "宾馆" translated to english is "hotel".
+
+By searching up this hotel in Baidu, we get:
+
+
+
+Notice that there is an interesting result:
+
+
+
+As I know a little bit of Chinese, I realised that it most likely referred to the location of the picture. Searching up this location on Baidu maps would give us the location of the photo, hence solving the challenge.
+
+Flag: nite{l3ts_put_1t_t1p2t1p_¬‿¬}
