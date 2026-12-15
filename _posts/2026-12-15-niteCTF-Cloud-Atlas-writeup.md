@@ -30,7 +30,7 @@ Google Lens results suggest that this is a place located in Mechuka Valley, Arun
 
 ![Description](../assets/img/cloud4.png)
 
-I tried to search around Mechuka Valley in Google Maps. In particular, I decided to search from a place called "Camp D-Zang", by following the Google Street View coverage. The reason for picking this place is because it is located near the hills/mountains and it only contains a singular path.
+Therefore, I decided to search around Mechuka Valley in Google Maps. In particular, I decided to search from a place called "Camp D-Zang", by following the Google Street View coverage. The reason for picking this place is because it is located near the hills/mountains and it only contains a singular path.
 
 ![Description](../assets/img/cloud5.png)
 
