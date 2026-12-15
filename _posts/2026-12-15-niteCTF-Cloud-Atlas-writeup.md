@@ -37,7 +37,7 @@ After following for some time, I reached the exact location in the challenge: ht
 
 Hence solving this challenge.
 
-Flag: 
+Flag: nite{0ne_must_1mag1n3_s1syphus_h@ppy_30862f37}
 
 
 
