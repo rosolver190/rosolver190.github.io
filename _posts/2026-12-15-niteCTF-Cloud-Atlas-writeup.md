@@ -34,9 +34,9 @@ Therefore, I decided to search around Mechuka Valley in Google Maps. In particul
 
 ![Description](../assets/img/cloud5.png)
 
-After following the street view coverage for some time, I reached the exact location as shown in the challenge: https://maps.app.goo.gl/GyqpQUQfghU48dQc7
+After following the street view coverage for some time, I reached the exact location as shown in the challenge: [https://maps.app.goo.gl/GyqpQUQfghU48dQc7](https://maps.app.goo.gl/GyqpQUQfghU48dQc7)
 
-Hence solving this challenge.
+Challenge solved.
 
 Flag: nite{0ne_must_1mag1n3_s1syphus_h@ppy_30862f37}
 
